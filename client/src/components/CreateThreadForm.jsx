@@ -37,7 +37,9 @@ function CreateThreadForm() {
         {mutation.isPending ? "Posting..." : "Post thread"}
       </button>
       {mutation.isError && (
-        <p className="err">{mutation.error.message}</p>
+        <p className="err">
+          Couldn't post your thread. Please check your input and try again.
+        </p>
       )}
     </form>
   );
